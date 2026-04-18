@@ -17,3 +17,7 @@ LINE Messaging APIで自動通知するシステムです。
 ## 実行方法
 ```bash
 python create_zoom_meeting.py
+# Zoom通知システム
+↓
+# Zoom通知システム！
+test
